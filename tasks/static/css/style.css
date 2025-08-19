@@ -1,0 +1,17 @@
+.body {
+    background: radial-gradient(circle, rgba(238, 174, 202, 1) 0%, rgba(148, 187, 233, 1) 100%);
+}
+
+/*
+.body {
+    background: hsla(220, 44%, 19%, 1);
+
+    background: linear-gradient(90deg, hsla(220, 44%, 19%, 1) 0%, hsla(39, 85%, 95%, 1) 100%);
+
+    background: -moz-linear-gradient(90deg, hsla(220, 44%, 19%, 1) 0%, hsla(39, 85%, 95%, 1) 100%);
+
+    background: -webkit-linear-gradient(90deg, hsla(220, 44%, 19%, 1) 0%, hsla(39, 85%, 95%, 1) 100%);
+
+    filter: progid: DXImageTransform.Microsoft.gradient(startColorstr="#1b2946", endColorstr="#fdf5e6", GradientType=1);
+}
+*/
